@@ -1,7 +1,3 @@
-<img src="assets/binary-hacker-banner.png" alt="Karthikeyan K. — portrait built from binary code" width="100%">
-
-<div align="center">
-
 # Karthikeyan K.
 
 **Aspiring Software Developer &nbsp;|&nbsp; Python &nbsp;|&nbsp; Backend Development**
