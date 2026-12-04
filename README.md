@@ -1,21 +1,316 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 460" width="1000" height="460" role="img" aria-label="K. Karthikeyan: Python Developer | Backend Development | Machine Learning" xmlns:c2pa="http://c2pa.org/manifest"><title>K. Karthikeyan: Python Developer | Backend Development | Machine Learning</title><style>text{font-family:'Avenir Next','Futura','Century Gothic','Trebuchet MS','Segoe UI',Verdana,sans-serif}.halo{animation:hl 5s ease-in-out infinite}.sway{animation:sw 7s ease-in-out infinite alternate}.sway2{animation:sw 9s ease-in-out infinite alternate-reverse}.sweep{animation:sp 8s linear infinite}@keyframes hl{0%,100%{opacity:.7}50%{opacity:1}}@keyframes sw{from{transform:rotate(-1.6deg)}to{transform:rotate(1.6deg)}}@keyframes sp{from{transform:translateY(0)}to{transform:translateY(560px)}}.r{opacity:0;animation:cyc 15s infinite backwards}.r1{opacity:1}.tw{animation:tw 4.5s ease-in-out infinite}@keyframes cyc{0%{opacity:0}3%{opacity:1}18%{opacity:1}21%{opacity:0}100%{opacity:0}}@keyframes tw{0%,100%{opacity:.25}50%{opacity:1}}@media (prefers-reduced-motion:reduce){.r,.tw{animation:none}.r{display:none}.r1{display:inline}.tw{opacity:.8}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><defs>
-<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#07020F"/><stop offset=".3" stop-color="#1A0838"/><stop offset=".55" stop-color="#4A1670"/><stop offset=".72" stop-color="#B8267E"/><stop offset=".86" stop-color="#FF5A6A"/><stop offset=".95" stop-color="#FF8A3D"/><stop offset="1" stop-color="#FFC857"/></linearGradient>
-<linearGradient id="gnd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A0F5E"/><stop offset=".25" stop-color="#1B0836"/><stop offset="1" stop-color="#07020F"/></linearGradient>
-<radialGradient id="halo"><stop offset="0" stop-color="#FF5FA8" stop-opacity=".6"/><stop offset=".5" stop-color="#FF2E88" stop-opacity=".18"/><stop offset="1" stop-color="#FF2E88" stop-opacity="0"/></radialGradient>
-<radialGradient id="refl"><stop offset="0" stop-color="#FF8A3D" stop-opacity=".55"/><stop offset="1" stop-color="#FF8A3D" stop-opacity="0"/></radialGradient>
-<linearGradient id="vig" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05010C" stop-opacity=".85"/><stop offset="1" stop-color="#05010C" stop-opacity="0"/></linearGradient>
-<linearGradient id="sweepg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".1"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity=".5"/></pattern>
-<clipPath id="rr"><rect width="1000" height="460" rx="22"/></clipPath>
-<linearGradient id="hot" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FF2E88"/><stop offset=".55" stop-color="#FF8A3D"/><stop offset="1" stop-color="#FFC857"/></linearGradient>
-<linearGradient id="sunv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE08A"/><stop offset=".45" stop-color="#FF8A3D"/><stop offset="1" stop-color="#FF2E88"/></linearGradient>
-<linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1D0C38"/><stop offset="1" stop-color="#0F0620"/></linearGradient>
-<linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF2E88"/><stop offset=".3" stop-color="#7B3FD0" stop-opacity=".6"/><stop offset=".6" stop-color="#25F4EE" stop-opacity=".7"/><stop offset="1" stop-color="#FF8A3D"/><animateTransform attributeName="gradientTransform" type="rotate" from="0 .5 .5" to="360 .5 .5" dur="12s" repeatCount="indefinite"/></linearGradient>
-<linearGradient id="word" x1="0" y1="0" x2="1" y2="0" spreadMethod="repeat"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".25" stop-color="#FFC6E0"/><stop offset=".5" stop-color="#FF5FA8"/><stop offset=".75" stop-color="#FF8A3D"/><stop offset="1" stop-color="#FFFFFF"/><animateTransform attributeName="gradientTransform" type="translate" from="-1 0" to="0 0" dur="7s" repeatCount="indefinite"/></linearGradient>
-<linearGradient id="rule" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FF2E88"/><stop offset=".5" stop-color="#FF8A3D"/><stop offset="1" stop-color="#FF8A3D" stop-opacity="0"/></linearGradient>
-<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".11"/><stop offset=".5" stop-color="#fff" stop-opacity=".03"/><stop offset="1" stop-color="#fff" stop-opacity=".06"/></linearGradient>
-<linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".1"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-<filter id="glow" x="-25%" y="-60%" width="150%" height="220%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-<filter id="blur" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="34"/></filter>
-<filter id="blur2" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="6"/></filter>
-</defs><g clip-path="url(#rr)"><rect width="1000" height="307" fill="url(#sky)"/><circle class="tw" cx="327" cy="32" r="0.7" fill="#FFE9F3" style="animation-delay:0.4s"/><circle class="tw" cx="535" cy="66" r="0.7" fill="#FFE9F3" style="animation-delay:4.5s"/><circle class="tw" cx="220" cy="22" r="1.5" fill="#FFE9F3" style="animation-delay:0.3s"/><circle class="tw" cx="99" cy="76" r="0.7" fill="#FFE9F3" style="animation-delay:4.7s"/><circle class="tw" cx="628" cy="101" r="0.7" fill="#FFE9F3" style="animation-delay:2.9s"/><circle class="tw" cx="399" cy="164" r="0.7" fill="#FFE9F3" style="animation-delay:2.8s"/><circle class="tw" cx="141" cy="75" r="0.7" fill="#FFE9F3" style="animation-delay:2.9s"/><circle class="tw" cx="559" cy="117" r="0.7" fill="#FFE9F3" style="animation-delay:2.9s"/><circle class="tw" cx="636" cy="67" r="0.7" fill="#FFE9F3" style="animation-delay:2.8s"/><circle class="tw" cx="617" cy="87" r="1.5" fill="#FFE9F3" style="animation-delay:3.9s"/><circle class="tw" cx="466" cy="156" r="1.2" fill="#FFE9F3" style="animation-delay:1.5s"/><circle class="tw" cx="788" cy="120" r="0.9" fill="#FFE9F3" style="animation-delay:0.4s"/><circle class="tw" cx="304" cy="87" r="1.2" fill="#FFE9F3" style="animation-delay:3.6s"/><circle class="tw" cx="292" cy="165" r="0.7" fill="#FFE9F3" style="animation-delay:2.6s"/><circle class="tw" cx="172" cy="63" r="1.5" fill="#FFE9F3" style="animation-delay:2.1s"/><circle class="tw" cx="953" cy="20" r="1.2" fill="#FFE9F3" style="animation-delay:1.7s"/><circle class="tw" cx="353" cy="87" r="1.5" fill="#FFE9F3" style="animation-delay:0.3s"/><circle class="tw" cx="102" cy="51" r="0.7" fill="#FFE9F3" style="animation-delay:0.3s"/><circle class="tw" cx="697" cy="111" r="1.5" fill="#FFE9F3" style="animation-delay:1.4s"/><circle class="tw" cx="388" cy="115" r="0.7" fill="#FFE9F3" style="animation-delay:4.7s"/><circle class="tw" cx="358" cy="106" r="1.5" fill="#FFE9F3" style="animation-delay:0.3s"/><circle class="tw" cx="763" cy="29" r="0.9" fill="#FFE9F3" style="animation-delay:2.0s"/><circle class="tw" cx="908" cy="87" r="0.9" fill="#FFE9F3" style="animation-delay:2.2s"/><circle class="tw" cx="548" cy="149" r="1.5" fill="#FFE9F3" style="animation-delay:4.3s"/><circle class="tw" cx="283" cy="74" r="1.2" fill="#FFE9F3" style="animation-delay:3.4s"/><circle class="tw" cx="383" cy="45" r="0.7" fill="#FFE9F3" style="animation-delay:0.9s"/><circle class="tw" cx="237" cy="45" r="1.5" fill="#FFE9F3" style="animation-delay:4.2s"/><circle class="tw" cx="189" cy="53" r="0.9" fill="#FFE9F3" style="animation-delay:2.1s"/><circle class="tw" cx="372" cy="98" r="0.9" fill="#FFE9F3" style="animation-delay:3.5s"/><circle class="tw" cx="515" cy="107" r="0.7" fill="#FFE9F3" style="animation-delay:2.3s"/><circle class="tw" cx="864" cy="160" r="1.5" fill="#FFE9F3" style="animation-delay:2.0s"/><circle class="tw" cx="396" cy="85" r="1.5" fill="#FFE9F3" style="animation-delay:0.3s"/><circle class="tw" cx="76" cy="41" r="0.9" fill="#FFE9F3" style="animation-delay:0.5s"/><circle class="tw" cx="599" cy="24" r="0.9" fill="#FFE9F3" style="animation-delay:2.7s"/><circle class="tw" cx="940" cy="106" r="0.7" fill="#FFE9F3" style="animation-delay:4.4s"/><circle class="tw" cx="612" cy="32" r="1.2" fill="#FFE9F3" style="animation-delay:4.8s"/><circle class="tw" cx="600" cy="84" r="0.7" fill="#FFE9F3" style="animation-delay:4.2s"/><circle class="tw" cx="983" cy="82" r="1.5" fill="#FFE9F3" style="animation-delay:1.6s"/><circle class="tw" cx="151" cy="128" r="1.2" fill="#FFE9F3" style="animation-delay:2.4s"/><circle class="tw" cx="688" cy="90" r="0.9" fill="#FFE9F3" style="animation-delay:4.8s"/><circle class="tw" cx="528" cy="31" r="0.7" fill="#FFE9F3" style="animation-delay:3.8s"/><circle class="tw" cx="302" cy="111" r="0.7" fill="#FFE9F3" style="animation-delay:3.5s"/><circle class="tw" cx="266" cy="67" r="0.9" fill="#FFE9F3" style="animation-delay:1.8s"/><circle class="tw" cx="228" cy="95" r="1.2" fill="#FFE9F3" style="animation-delay:3.2s"/><circle class="tw" cx="611" cy="134" r="0.9" fill="#FFE9F3" style="animation-delay:4.0s"/><circle class="tw" cx="812" cy="126" r="0.9" fill="#FFE9F3" style="animation-delay:1.0s"/><circle class="halo" cx="775" cy="235" r="250" fill="url(#halo)"/><mask id="sm"><rect x="650" y="110" width="250" height="250" fill="#fff"/><rect x="650" y="243" width="250" height="3" fill="#000"/><rect x="650" y="257" width="250" height="5" fill="#000"/><rect x="650" y="273" width="250" height="7" fill="#000"/><rect x="650" y="291" width="250" height="9" fill="#000"/><rect x="650" y="311" width="250" height="11" fill="#000"/><rect x="650" y="333" width="250" height="13" fill="#000"/></mask><circle cx="775" cy="235" r="125" fill="url(#sunv)" mask="url(#sm)"/><rect x="392" y="269" width="31" height="36" fill="#1A0838"/><rect x="425" y="261" width="24" height="44" fill="#1A0838"/><rect x="434" y="287" width="2.5" height="3" fill="#FF5FA8" opacity=".7"/><rect x="442" y="287" width="2.5" height="3" fill="#FF5FA8" opacity=".7"/><rect x="453" y="277" width="18" height="28" fill="#1A0838"/><rect x="474" y="279" width="31" height="26" fill="#1A0838"/><rect x="483" y="290" width="2.5" height="3" fill="#FF5FA8" opacity=".7"/><rect x="496" y="297" width="2.5" height="3" fill="#FF5FA8" opacity=".7"/><rect x="511" y="261" width="16" height="44" fill="#1A0838"/><rect x="515" y="272" width="2.5" height="3" fill="#FF5FA8" opacity=".7"/><rect x="520" y="277" width="2.5" height="3" fill="#FF5FA8" opacity=".7"/><rect x="532" y="264" width="21" height="41" fill="#1A0838"/><rect x="536" y="293" width="2.5" height="3" fill="#FF5FA8" opacity=".7"/><rect x="546" y="280" width="2.5" height="3" fill="#FF5FA8" opacity=".7"/><rect x="558" y="244" width="28" height="61" fill="#1A0838"/><rect x="589" y="283" width="21" height="22" fill="#1A0838"/><rect x="613" y="262" width="34" height="43" fill="#1A0838"/><rect x="635" y="296" width="2.5" height="3" fill="#FF5FA8" opacity=".7"/><rect y="305" width="1000" height="155" fill="url(#gnd)"/><ellipse cx="775" cy="319" rx="210" ry="26" fill="url(#refl)"/><line x1="775" y1="305" x2="-935" y2="460" stroke="#FF2E88" stroke-opacity=".5" stroke-width="1.2"/><line x1="775" y1="305" x2="-840" y2="460" stroke="#FF2E88" stroke-opacity=".5" stroke-width="1.2"/><line x1="775" y1="305" x2="-745" y2="460" stroke="#FF2E88" stroke-opacity=".5" stroke-width="1.2"/><line x1="775" y1="305" x2="-650" y2="460" stroke="#FF2E88" stroke-opacity=".5" stroke-width="1.2"/><line x1="775" y1="305" x2="-555" y2="460" stroke="#FF2E88" stroke-opacity=".5" stroke-width="1.2"/><line x1="775" y1="305" x2="-460" y2="460" stroke="#FF2E88" stroke-opacity=".5" stroke-width="1.2"/><line x1="775" y1="305" x2="-365" y2="460" stroke="#FF2E88" stroke-opacity=".5" stroke-width="1.2"/><line x1="775" y1="305" x2="-270" y2="460" stroke="#FF2E88" stroke-opacity=".5" stroke-width="1.2"/><line x1="775" y1="305" x2="-175" y2="460" stroke="#FF2E88" stroke-opacity=".5" stroke-width="1.2"/><line x1="775" y1="305" x2="-80" y2="460" stroke="#FF2E88" stroke-opacity=".5" stroke-width="1.2"/><line x1="775" y1="305" x2="15" y2="460" stroke="#FF2E88" stroke-opacity=".5" stroke-width="1.2"/><line x1="775" y1="305" x2="110" y2="460" stroke="#FF2E88" stroke-opacity=".5" stroke-width="1.2"/><line x1="775" y1="305" x2="205" y2="460" stroke="#FF2E88" stroke-opacity=".5" stroke-width="1.2"/><line x1="775" y1="305" x2="300" y2="460" stroke="#FF2E88" stroke-opacity=".5" stroke-width="1.2"/><line x1="775" y1="305" x2="395" y2="460" stroke="#FF2E88" stroke-opacity=".5" stroke-width="1.2"/><line x1="775" y1="305" x2="490" y2="460" stroke="#FF2E88" stroke-opacity=".5" stroke-width="1.2"/><line x1="775" y1="305" x2="585" y2="460" stroke="#FF2E88" stroke-opacity=".5" stroke-width="1.2"/><line x1="775" y1="305" x2="680" y2="460" stroke="#FF2E88" stroke-opacity=".5" stroke-width="1.2"/><line x1="775" y1="305" x2="775" y2="460" stroke="#FF2E88" stroke-opacity=".5" stroke-width="1.2"/><line x1="775" y1="305" x2="870" y2="460" stroke="#FF2E88" stroke-opacity=".5" stroke-width="1.2"/><line x1="775" y1="305" x2="965" y2="460" stroke="#FF2E88" stroke-opacity=".5" stroke-width="1.2"/><line x1="775" y1="305" x2="1060" y2="460" stroke="#FF2E88" stroke-opacity=".5" stroke-width="1.2"/><line x1="775" y1="305" x2="1155" y2="460" stroke="#FF2E88" stroke-opacity=".5" stroke-width="1.2"/><line x1="775" y1="305" x2="1250" y2="460" stroke="#FF2E88" stroke-opacity=".5" stroke-width="1.2"/><line x1="775" y1="305" x2="1345" y2="460" stroke="#FF2E88" stroke-opacity=".5" stroke-width="1.2"/><line x1="775" y1="305" x2="1440" y2="460" stroke="#FF2E88" stroke-opacity=".5" stroke-width="1.2"/><line x1="775" y1="305" x2="1535" y2="460" stroke="#FF2E88" stroke-opacity=".5" stroke-width="1.2"/><line x1="775" y1="305" x2="1630" y2="460" stroke="#FF2E88" stroke-opacity=".5" stroke-width="1.2"/><line x1="775" y1="305" x2="1725" y2="460" stroke="#FF2E88" stroke-opacity=".5" stroke-width="1.2"/><line x1="775" y1="305" x2="1820" y2="460" stroke="#FF2E88" stroke-opacity=".5" stroke-width="1.2"/><line x1="775" y1="305" x2="1915" y2="460" stroke="#FF2E88" stroke-opacity=".5" stroke-width="1.2"/><line x1="775" y1="305" x2="2010" y2="460" stroke="#FF2E88" stroke-opacity=".5" stroke-width="1.2"/><line x1="775" y1="305" x2="2105" y2="460" stroke="#FF2E88" stroke-opacity=".5" stroke-width="1.2"/><line x1="775" y1="305" x2="2200" y2="460" stroke="#FF2E88" stroke-opacity=".5" stroke-width="1.2"/><line x1="775" y1="305" x2="2295" y2="460" stroke="#FF2E88" stroke-opacity=".5" stroke-width="1.2"/><line x1="775" y1="305" x2="2390" y2="460" stroke="#FF2E88" stroke-opacity=".5" stroke-width="1.2"/><line x1="775" y1="305" x2="2485" y2="460" stroke="#FF2E88" stroke-opacity=".5" stroke-width="1.2"/><line x1="0" y1="306.5" x2="1000" y2="306.5" stroke="#FF2E88" stroke-opacity="0.26" stroke-width="1.2"/><line x1="0" y1="311.6" x2="1000" y2="311.6" stroke="#FF2E88" stroke-opacity="0.31" stroke-width="1.2"/><line x1="0" y1="320.4" x2="1000" y2="320.4" stroke="#FF2E88" stroke-opacity="0.35" stroke-width="1.2"/><line x1="0" y1="333.2" x2="1000" y2="333.2" stroke="#FF2E88" stroke-opacity="0.40" stroke-width="1.2"/><line x1="0" y1="350.1" x2="1000" y2="350.1" stroke="#FF2E88" stroke-opacity="0.44" stroke-width="1.2"/><line x1="0" y1="371.2" x2="1000" y2="371.2" stroke="#FF2E88" stroke-opacity="0.49" stroke-width="1.2"/><line x1="0" y1="396.4" x2="1000" y2="396.4" stroke="#FF2E88" stroke-opacity="0.53" stroke-width="1.2"/><line x1="0" y1="426.0" x2="1000" y2="426.0" stroke="#FF2E88" stroke-opacity="0.58" stroke-width="1.2"/><line x1="0" y1="460.0" x2="1000" y2="460.0" stroke="#FF2E88" stroke-opacity="0.62" stroke-width="1.2"/><rect y="304" width="1000" height="2" fill="#FFC857" opacity=".85"/><g class="sway" style="transform-origin:962px 466px"><path d="M956,466 Q956.6,301.0 923.5,166 L929,166 Q965.6,301.0 969,466 Z" fill="#07020F"/><path d="M926.0,166.0 Q875.9,123.0 821.4,192.2 Q873.2,138.7 926.0,166.0Z" fill="#07020F"/><path d="M926.0,166.0 Q889.9,93.6 835.6,139.7 Q878.5,107.2 926.0,166.0Z" fill="#07020F"/><path d="M926.0,166.0 Q921.9,94.5 895.0,112.7 Q907.6,99.2 926.0,166.0Z" fill="#07020F"/><path d="M926.0,166.0 Q952.9,102.0 957.0,112.7 Q938.6,97.3 926.0,166.0Z" fill="#07020F"/><path d="M926.0,166.0 Q980.3,115.3 1016.4,139.7 Q968.9,101.8 926.0,166.0Z" fill="#07020F"/><path d="M926.0,166.0 Q980.5,148.1 1030.6,192.2 Q977.7,132.4 926.0,166.0Z" fill="#07020F"/><path d="M926.0,166.0 Q959.6,171.3 998.9,221.9 Q963.2,160.3 926.0,166.0Z" fill="#07020F"/><path d="M926.0,166.0 Q886.7,153.8 853.1,221.9 Q890.2,164.7 926.0,166.0Z" fill="#07020F"/></g><g class="sway2" style="transform-origin:900px 466px"><path d="M894,466 Q897.3,347.75 879.5,251 L885,251 Q906.3,347.75 907,466 Z" fill="#0C0420"/><path d="M882.0,251.0 Q846.3,220.4 807.5,269.6 Q844.4,231.5 882.0,251.0Z" fill="#0C0420"/><path d="M882.0,251.0 Q856.3,199.5 817.7,232.3 Q848.2,209.1 882.0,251.0Z" fill="#0C0420"/><path d="M882.0,251.0 Q879.1,200.1 859.9,213.1 Q868.9,203.4 882.0,251.0Z" fill="#0C0420"/><path d="M882.0,251.0 Q901.2,205.4 904.1,213.1 Q891.0,202.1 882.0,251.0Z" fill="#0C0420"/><path d="M882.0,251.0 Q920.7,214.9 946.3,232.3 Q912.6,205.3 882.0,251.0Z" fill="#0C0420"/><path d="M882.0,251.0 Q920.8,238.3 956.5,269.6 Q918.8,227.1 882.0,251.0Z" fill="#0C0420"/><path d="M882.0,251.0 Q905.9,254.7 933.9,290.8 Q908.5,247.0 882.0,251.0Z" fill="#0C0420"/><path d="M882.0,251.0 Q854.0,242.3 830.1,290.8 Q856.5,250.1 882.0,251.0Z" fill="#0C0420"/></g><rect width="1000" height="90" fill="url(#vig)"/><rect y="400" width="1000" height="60" fill="url(#vig)" transform="rotate(180 500.0 430)"/><rect width="1000" height="460" fill="url(#scan)" opacity=".28"/><rect class="sweep" x="0" y="-80" width="1000" height="80" fill="url(#sweepg)"/></g><text x="57" y="173" font-size="64" fill="#25F4EE" font-weight="800" font-style="italic" text-anchor="start" textLength="560" lengthAdjust="spacingAndGlyphs" opacity=".45">KARTHIKEYAN K.</text><text x="62.5" y="177.5" font-size="64" fill="#FF2E88" font-weight="800" font-style="italic" text-anchor="start" textLength="560" lengthAdjust="spacingAndGlyphs" filter="url(#glow)" opacity=".9">KARTHIKEYAN K.</text><text x="60" y="175" font-size="64" fill="url(#word)" font-weight="800" font-style="italic" text-anchor="start" textLength="560" lengthAdjust="spacingAndGlyphs">KARTHIKEYAN K.</text><text x="60" y="222" font-size="19" fill="#FFF1EA" font-weight="500" text-anchor="start" textLength="560">Python Developer | Backend Development | Machine Learning</text><rect x="60" y="238" width="64" height="3" rx="1.5" fill="url(#hot)"/><text x="60" y="276" font-size="17" fill="#25F4EE" font-weight="600" text-anchor="start" class="r r1" style="animation-delay:0s">&gt; Python Developer</text><text x="60" y="276" font-size="17" fill="#25F4EE" font-weight="600" text-anchor="start" class="r r2" style="animation-delay:3s">&gt; Backend Development Enthusiast</text><text x="60" y="276" font-size="17" fill="#25F4EE" font-weight="600" text-anchor="start" class="r r3" style="animation-delay:6s">&gt; Machine Learning Explorer</text><text x="60" y="276" font-size="17" fill="#25F4EE" font-weight="600" text-anchor="start" class="r r4" style="animation-delay:9s">&gt; Natural Language Processing</text><text x="60" y="276" font-size="17" fill="#25F4EE" font-weight="600" text-anchor="start" class="r r5" style="animation-delay:12s">&gt; Building Practical Software Solutions</text><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpjMjJmMGU1MS1lMjY3LTQ1NjYtOGUzNi0zMDFhMGFiZTJhM2MAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaPcOy/5/ko+1i4H1R6qzD6EAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpiNWNlZDU5My01ODY2LTQ5NjEtYWRlMy00YjMzNWQ2ZmUyOWZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoCiuNbSXfxhNowyJeyhBn9gAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggEwewFklTVKHBr1pLiB290paY/ieQgjW65tBfmWFUkmekZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaErCn41UbFuZ/pV2jSS7io8AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIMqXCWnmr+V4wZ+LC1BfC2aH8YORMFP4juNEXCrHN8vsZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GUzfZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmMyMmYwZTUxLWUyNjctNDU2Ni04ZTM2LTMwMWEwYWJlMmEzYy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjBjM2E5MWFiLTNlNGYtNGI4NC1iMjVlLTA2ZDRkOTEzNTA2ZnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCATB7AWSVNUocGvWkuIHb3Slpj+J5CCNbrm0F+ZYVSSZ6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggHrtMW23C2/7GGA4cSROuuM2r7NF4DxwKF01HTeYg+iyiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg7gFmJES7NUVZUaD0xUH1OF0LX7bP7ZSb0MHOPrdfV050Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQAIVzOItRTl1xW8gMTOAqVYrTRK0M3VOXZLDo5GZddGokngBtrR5nHC8s0+Np9MKt9O1lv2q4av2lhVz58FSWyA=</c2pa:manifest></metadata></svg>
+<a id="readme-top"></a>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0A0414,45:5B1A78,75:FF2E88,100:FF8A3D&text=KARTHIKEYAN%20K.&fontColor=FFF1EA&fontSize=60&fontAlignY=36&desc=Python%20Developer%20%7C%20Backend%20Development%20%7C%20Machine%20Learning&descSize=18&descAlignY=58&descColor=FFE9F3&animation=fadeIn" width="100%" alt="K. Karthikeyan: Python Developer | Backend Development | Machine Learning">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3200&pause=900&color=FF5FA8&center=true&vCenter=true&width=720&height=44&lines=Python+Developer;Backend+Development+Enthusiast;Machine+Learning+Explorer;Natural+Language+Processing;Building+Practical+Software+Solutions" alt="Python Developer, Backend Development Enthusiast, Machine Learning Explorer, Natural Language Processing, Building Practical Software Solutions">
+
+<br>
+
+**MCA graduate passionate about building practical software solutions through Python, databases, Machine Learning and NLP.**
+
+<br>
+
+<a href="https://www.linkedin.com/in/karthikeyan-k-he-him/"><img src="https://img.shields.io/badge/LinkedIn-Connect-FF2E88?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://github.com/karthikkeyan46"><img src="https://img.shields.io/badge/GitHub-karthikkeyan46-0F0620?style=for-the-badge&logo=github&logoColor=FF8A3D" alt="GitHub"></a>
+<a href="mailto:karthikeyancodes22@gmail.com"><img src="https://img.shields.io/badge/Email-Get_in_touch-FF8A3D?style=for-the-badge&logo=gmail&logoColor=0F0620" alt="Email"></a>
+
+<br><br>
+
+<a href="#about">About</a> &nbsp;/&nbsp;
+<a href="#education">Education</a> &nbsp;/&nbsp;
+<a href="#technical-skills">Skills</a> &nbsp;/&nbsp;
+<a href="#featured-projects">Projects</a> &nbsp;/&nbsp;
+<a href="#experience">Experience</a> &nbsp;/&nbsp;
+<a href="#certifications">Certifications</a> &nbsp;/&nbsp;
+<a href="#leadership-and-achievements">Achievements</a> &nbsp;/&nbsp;
+<a href="#github-analytics">GitHub Activity</a> &nbsp;/&nbsp;
+<a href="#contact">Contact</a>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF2E88,50:FF8A3D,100:FFC857&height=2" width="100%" alt="">
+
+## About
+
+I'm an MCA graduate from **J.J. College of Arts & Science (Autonomous), Pudukkottai**. I enjoy building practical applications and using programming to solve real-world problems.
+
+My interests are Python development, backend engineering, database management, Machine Learning, Natural Language Processing and Generative AI. I have built an AI-powered resume screening application and a text clustering project, and completed a one-month AI software internship at BY8Labs.
+
+**Career objective:** seeking entry-level Python Developer and Backend Developer opportunities to apply my programming, SQL, NLP and software development skills while contributing to practical software solutions.
+
+**Based in** Pudukkottai, Tamil Nadu, India &nbsp;·&nbsp; **Open to** entry-level opportunities and relocation.
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF2E88,50:FF8A3D,100:FFC857&height=2" width="100%" alt="">
+
+## Education
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### MCA
+**Master of Computer Applications** · 2024–2026
+
+J.J. College of Arts & Science (Autonomous), Pudukkottai
+<br>Bharathidasan University, Tiruchirappalli
+
+**CGPA 8.44** &nbsp;·&nbsp; **82.64%** &nbsp;·&nbsp; **Grade A+**
+
+</td>
+<td width="50%" valign="top">
+
+### BCA
+**Bachelor of Computer Applications** · 2021–2024
+
+J.J. College of Arts & Science (Autonomous), Pudukkottai
+<br>Bharathidasan University, Tiruchirappalli
+
+**CGPA 8.15** &nbsp;·&nbsp; **79.61%** &nbsp;·&nbsp; **Grade A+**
+
+</td>
+</tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF2E88,50:FF8A3D,100:FFC857&height=2" width="100%" alt="">
+
+## Technical Skills
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,mysql,sklearn,git,github,vscode,jupyter,linux,bash&theme=dark" alt="Python, MySQL, Scikit-learn, Git, GitHub, VS Code, Jupyter, Linux, Bash">
+
+</div>
+
+<br>
+
+| Category | Skills |
+| :-- | :-- |
+| **Programming** | Python · SQL · Object-Oriented Programming · Data Structures and Algorithms Fundamentals |
+| **Backend and Database** | REST APIs · MySQL · DBMS · CRUD Operations |
+| **AI and Machine Learning** | Machine Learning · Natural Language Processing · Scikit-learn · TF-IDF · Cosine Similarity · Text Preprocessing · Keyword Extraction · K-Means · Hierarchical Clustering |
+| **Generative AI** | Prompt Engineering · AI Chatbots · AI Agents · RAG Basics |
+| **Tools** | Git · GitHub · Jupyter Notebook · VS Code · Linux · Shell Scripting |
+| **Other** | Microsoft Excel · Microsoft Word |
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF2E88,50:FF8A3D,100:FFC857&height=2" width="100%" alt="">
+
+## Featured Projects
+
+<table>
+<tr>
+<td valign="top">
+
+### HireRank: AI-Powered Smart Hiring System
+**2026**
+
+An AI-powered desktop application designed to assist resume screening and job matching.
+
+- PDF resume parsing using PyMuPDF
+- Job description matching
+- TF-IDF and Cosine Similarity
+- ATS scoring engine
+- Skill and keyword matching
+- Missing-skill identification
+- Candidate ranking
+- Personalised 30-day learning roadmap
+- Interview question generation
+- HR candidate shortlisting
+- CSV export
+- MySQL database integration
+
+<img src="https://img.shields.io/badge/Python-0F0620?style=flat-square&logo=python&logoColor=FF8A3D" alt="Python">
+<img src="https://img.shields.io/badge/CustomTkinter-0F0620?style=flat-square&labelColor=0F0620&color=FF2E88" alt="CustomTkinter">
+<img src="https://img.shields.io/badge/PyMuPDF-0F0620?style=flat-square&labelColor=0F0620&color=FF2E88" alt="PyMuPDF">
+<img src="https://img.shields.io/badge/Scikit--learn-0F0620?style=flat-square&logo=scikitlearn&logoColor=FF8A3D" alt="Scikit-learn">
+<img src="https://img.shields.io/badge/MySQL-0F0620?style=flat-square&logo=mysql&logoColor=FF8A3D" alt="MySQL">
+<img src="https://img.shields.io/badge/NLP-0F0620?style=flat-square&labelColor=0F0620&color=FF2E88" alt="NLP">
+
+<a href="https://github.com/karthikkeyan46/ATS-RESUME-TRACKER/tree/main"><img src="https://img.shields.io/badge/View_Repository-FF2E88?style=for-the-badge&logo=github&logoColor=white" alt="View HireRank repository on GitHub"></a>
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### Subject Level Clustering System
+**2024 · Academic project**
+
+A machine learning project designed to group academic subjects according to textual similarity.
+
+- Text preprocessing
+- Text vectorization
+- K-Means clustering
+- Hierarchical clustering
+- Academic subject analysis
+
+<img src="https://img.shields.io/badge/Python-0F0620?style=flat-square&logo=python&logoColor=FF8A3D" alt="Python">
+<img src="https://img.shields.io/badge/Machine_Learning-0F0620?style=flat-square&labelColor=0F0620&color=FF2E88" alt="Machine Learning">
+<img src="https://img.shields.io/badge/NLP-0F0620?style=flat-square&labelColor=0F0620&color=FF2E88" alt="NLP">
+<img src="https://img.shields.io/badge/K--Means-0F0620?style=flat-square&labelColor=0F0620&color=FF2E88" alt="K-Means">
+<img src="https://img.shields.io/badge/Hierarchical_Clustering-0F0620?style=flat-square&labelColor=0F0620&color=FF2E88" alt="Hierarchical Clustering">
+
+</td>
+</tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF2E88,50:FF8A3D,100:FFC857&height=2" width="100%" alt="">
+
+## Experience
+
+<table>
+<tr>
+<td valign="top">
+
+**AI Software Intern, BY8Labs**
+<br>May 2025 · 1 month · Internship
+
+- Developed ATS Resume Ranker using Python
+- Implemented resume ranking against job descriptions
+- Applied Python fundamentals and Object-Oriented Programming
+- Used modular coding for application logic and data processing
+- Gained exposure to requirements, development, testing and debugging
+
+</td>
+</tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF2E88,50:FF8A3D,100:FFC857&height=2" width="100%" alt="">
+
+## Certifications
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**AI Software Internship Certificate**
+<br>BY8Labs
+<br><a href="https://drive.google.com/file/d/1PsJPvPP44JFIvBfv7YXLSv9TY-EMg-jX/view"><img src="https://img.shields.io/badge/View_Certificate-FF2E88?style=flat-square&logo=googledrive&logoColor=white" alt="View AI Software Internship Certificate"></a>
+
+</td>
+<td width="50%" valign="top">
+
+**Introduction to SQL**
+<br>&nbsp;
+<br><a href="https://drive.google.com/file/d/1rFC23jqYTJ_ouy1paoUhaE6bdWZJI7b5/view"><img src="https://img.shields.io/badge/View_Certificate-FF2E88?style=flat-square&logo=googledrive&logoColor=white" alt="View Introduction to SQL certificate"></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**Linux Commands and Shell Scripting**
+<br>&nbsp;
+<br><a href="https://drive.google.com/file/d/149RYoXsQfrHucKOaUiygEYjdN9A07H3j/view"><img src="https://img.shields.io/badge/View_Certificate-FF2E88?style=flat-square&logo=googledrive&logoColor=white" alt="View Linux Commands and Shell Scripting certificate"></a>
+
+</td>
+<td width="50%" valign="top">
+
+**Prompt Engineering**
+<br>&nbsp;
+<br><a href="https://drive.google.com/file/d/1JQlRaKZrDlXSFV20FSwgoAtv0lfz53HB/view"><img src="https://img.shields.io/badge/View_Certificate-FF2E88?style=flat-square&logo=googledrive&logoColor=white" alt="View Prompt Engineering certificate"></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**Agile with Atlassian Jira**
+<br>&nbsp;
+<br><a href="https://drive.google.com/file/d/1D_xniWQgNck_-Ktr_x5QH5Qz4T35WI28/view"><img src="https://img.shields.io/badge/View_Certificate-FF2E88?style=flat-square&logo=googledrive&logoColor=white" alt="View Agile with Atlassian Jira certificate"></a>
+
+</td>
+<td width="50%" valign="top">
+
+**TCS iON Career Edge – Young Professional**
+<br>TCS iON
+<br><a href="https://drive.google.com/file/d/1w3125MUHohmMWxgTkDQa8DzkMVU3LySA/view"><img src="https://img.shields.io/badge/View_Certificate-FF2E88?style=flat-square&logo=googledrive&logoColor=white" alt="View TCS iON Career Edge certificate"></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**Project Management**
+<br>IIT Roorkee
+<br><a href="https://drive.google.com/file/d/1T-fm79TjVce721vpBUosvK6r41BiZd_9/view"><img src="https://img.shields.io/badge/View_Certificate-FF2E88?style=flat-square&logo=googledrive&logoColor=white" alt="View Project Management certificate"></a>
+
+</td>
+<td width="50%" valign="top">
+
+**Developing Soft Skills and Personality**
+<br>IIT Kanpur
+<br><a href="https://drive.google.com/file/d/1Kt1itjmloNLMezvifvDSNAT_Kf9W02se/view"><img src="https://img.shields.io/badge/View_Certificate-FF2E88?style=flat-square&logo=googledrive&logoColor=white" alt="View Developing Soft Skills and Personality certificate"></a>
+
+</td>
+</tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF2E88,50:FF8A3D,100:FFC857&height=2" width="100%" alt="">
+
+## Leadership and Achievements
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**CAD Fest, Team Lead**
+
+- Coordinated team members
+- Supported execution of the departmental event
+
+</td>
+<td width="50%" valign="top">
+
+**Student Representative**
+
+- Supported student coordination
+- Participated in academic activities
+
+</td>
+</tr>
+</table>
+
+**Languages:** Tamil (native) · English (professional working proficiency)
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF2E88,50:FF8A3D,100:FFC857&height=2" width="100%" alt="">
+
+## GitHub Analytics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=karthikkeyan46&show_icons=true&hide_border=false&bg_color=0F0620&title_color=FF5FA8&icon_color=25F4EE&text_color=FFF1EA&border_color=3D1D66" alt="GitHub stats for karthikkeyan46">
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=karthikkeyan46&layout=compact&langs_count=6&bg_color=0F0620&title_color=FF5FA8&text_color=FFF1EA&border_color=3D1D66" alt="Top languages for karthikkeyan46">
+
+<img src="https://streak-stats.demolab.com/?user=karthikkeyan46&background=0F0620&border=3D1D66&ring=FF5FA8&fire=FF8A3D&currStreakNum=FFF1EA&sideNums=FFF1EA&currStreakLabel=FF5FA8&sideLabels=BBA8D0&dates=BBA8D0" alt="GitHub streak for karthikkeyan46">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=karthikkeyan46&bg_color=0F0620&color=FF5FA8&line=FF8A3D&point=FFF1EA&area=true&area_color=FF2E88&hide_border=true" width="100%" alt="Contribution activity graph for karthikkeyan46">
+
+<sub>If a card doesn't load, the free stats service may be busy. The live numbers are always on my <a href="https://github.com/karthikkeyan46">GitHub profile</a>.</sub>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF2E88,50:FF8A3D,100:FFC857&height=2" width="100%" alt="">
+
+## Contact
+
+<div align="center">
+
+Open to entry-level Python Developer and Backend Developer opportunities. Let's connect and build something meaningful.
+
+<br>
+
+<a href="https://www.linkedin.com/in/karthikeyan-k-he-him/"><img src="https://img.shields.io/badge/LinkedIn-Connect-FF2E88?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://github.com/karthikkeyan46"><img src="https://img.shields.io/badge/GitHub-karthikkeyan46-0F0620?style=for-the-badge&logo=github&logoColor=FF8A3D" alt="GitHub"></a>
+<a href="mailto:karthikeyancodes22@gmail.com"><img src="https://img.shields.io/badge/Email-karthikeyancodes22%40gmail.com-FF8A3D?style=for-the-badge&logo=gmail&logoColor=0F0620" alt="Email karthikeyancodes22@gmail.com"></a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=140&color=0:FF8A3D,50:FF2E88,100:0A0414&text=K.%20Karthikeyan&fontColor=FFF1EA&fontSize=26&fontAlignY=62&animation=twinkling" width="100%" alt="K. Karthikeyan">
+
+<sub>Building practical solutions. Learning continuously. Growing through code.</sub>
+
+<br>
+
+<sub><a href="https://github.com/karthikkeyan46">GitHub</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/karthikeyan-k-he-him/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:karthikeyancodes22@gmail.com">Email</a> &nbsp;·&nbsp; <a href="#readme-top">Back to top</a></sub>
+
+</div>
