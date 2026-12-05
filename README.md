@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?r=0:0A0414,45:5B1A78,75:FF2E88,100:FF8A3D&text=KARTHIKEYAN%20K.&fontColor=FFF1EA&fontSize=60&fontAlignY=36&desc=Python%20Developer%20%7C%20Backend%20Development%20%7C%20Machine%20Learning&descSize=18&descAlignY=58&descColor=FFE9F3&animation=fadeIn" width="100%" alt="K. Karthikeyan: Python Developer | Backend Development | Machine Learning">
+<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0A0414,45:5B1A78,75:FF2E88,100:FF8A3D&text=KARTHIKEYAN%20K.&fontColor=FFF1EA&fontSize=60&fontAlignY=36&desc=Python%20Developer%20%7C%20Backend%20Development%20%7C%20Machine%20Learning&descSize=18&descAlignY=58&descColor=FFE9F3&animation=fadeIn" width="100%" alt="K. Karthikeyan: Python Developer | Backend Development | Machine Learning">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3200&pause=900&color=FF5FA8&center=true&vCenter=true&width=720&height=44&lines=Python+Developer;Backend+Development+Enthusiast;Machine+Learning+Explorer;Natural+Language+Processing;Building+Practical+Software+Solutions" alt="Python Developer, Backend Development Enthusiast, Machine Learning Explorer, Natural Language Processing, Building Practical Software Solutions">
 
